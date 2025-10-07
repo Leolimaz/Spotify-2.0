@@ -1,0 +1,6 @@
+@Sportify_2_HostAddress = http://localhost:5006
+
+GET {{Sportify_2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

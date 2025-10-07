@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sportify 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- MENU LATERAL -->
+    <aside class="menu">
+      <h2>🎵 Sportify</h2>
+      <form id="form-musica" enctype="multipart/form-data">
+        <input type="text" id="titulo" name="titulo" placeholder="Título" required>
+        <input type="text" id="artista" name="artista" placeholder="Artista" required>
+        <input type="text" id="tipo" name="tipo" placeholder="Tipo (Funk, Trap...)" required>
+        <input type="file" id="arquivo" name="arquivo" accept=".mp3" required>
+        <input type="file" id="capa" name="capa" accept="image/*">
+        <button type="submit">Adicionar Música</button>
+      </form>
+    </aside>
+
+    <!-- LISTA DE MÚSICAS -->
+    <main class="musicas">
+      <h2>Suas músicas</h2>
+      <h3>site para fins de estudo</h3>
+
+      <div id="lista-musicas"></div>
+    </main>
+  </div>
+
+  <!-- PLAYER FIXO -->
+  <footer>
+    <audio id="audio-player" controls></audio>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
